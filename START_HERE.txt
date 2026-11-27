@@ -1,0 +1,5 @@
+1. Extract the entire ZIP file using Extract All.
+2. Open the Jayram_Reddy_Website folder.
+3. Double-click index.html or open it in Chrome or Edge.
+4. Keep the assets folder next to index.html. Do not move index.html alone.
+5. To share online, publish the extracted website files with a web host.
